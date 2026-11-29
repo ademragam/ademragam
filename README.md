@@ -1,16 +1,16 @@
-## Hi there 👋
+### hey, i'm adem.
 
-<!--
-**ademragam/ademragam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+computer science student. building stuff, figuring it out as i go.
 
-Here are some ideas to get you started:
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" alt="a cat enthusiastically typing on a laptop" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>very serious computer science happening here.</sub>
+
+[the stuff](https://github.com/ademragam?tab=repositories) · [the commits](https://github.com/ademragam?tab=overview#js-contribution-activity)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg" />
+  <img src="assets/contributions.svg" width="600" alt="my contribution squares falling onto the words it worked locally" />
+</picture>
+
+<sub>my contributions, subject to gravity.</sub>
