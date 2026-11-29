@@ -10,7 +10,7 @@ computer science student. building stuff, figuring it out as i go.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg" />
-  <img src="assets/contributions.svg" width="600" alt="my contribution squares falling onto the words it worked locally" />
+  <img src="assets/contributions.svg" width="380" alt="my daily contributions as a tiny skyline" />
 </picture>
 
-<sub>my contributions, subject to gravity.</sub>
+<sub>a little skyline of my contributions.</sub>

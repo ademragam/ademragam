@@ -1,4 +1,4 @@
-name: contribution gravity
+name: contribution skyline
 
 on:
   workflow_dispatch:
@@ -6,13 +6,13 @@ on:
     - cron: '17 5 * * *'
   push:
     branches: [main]
-    paths: [.github/workflows/contributions.yml]
+    paths: [.github/workflows/contributions.yml, scripts/contributions.py]
 
 permissions:
   contents: write
 
 concurrency:
-  group: contribution-gravity
+  group: contribution-skyline
   cancel-in-progress: false
 
 jobs:
@@ -25,27 +25,11 @@ jobs:
           ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
 
-      - name: let the commits fall
-        uses: flycran/github-gravity@d1b615c2309f4913115447efb5e36817364479ab
-        with:
-          username: ${{ github.repository_owner }}
-          token: ${{ secrets.GITHUB_TOKEN }}
-          text: it worked locally
-          output-path: assets/contributions.svg
-          font-size: '28'
-          shape: square
-          text-color: '#24292f'
-          scale: '2'
-          speed: '2'
-          max-simulation-time: '18'
-
-      - name: prepare the dark version
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          svg = Path('assets/contributions.svg').read_text()
-          Path('assets/contributions-dark.svg').write_text(svg.replace('fill="#24292f"', 'fill="#e6edf3"'))
-          PY
+      - name: build a little skyline
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/contributions.py "$PROFILE_USER"
 
       - name: save updated contributions
         env:
@@ -66,7 +50,7 @@ jobs:
           update = {
               'branch': {'repositoryNameWithOwner': os.environ['REPOSITORY'], 'branchName': os.environ['BRANCH']},
               'expectedHeadOid': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
-              'message': {'headline': 'docs: refresh contribution gravity'},
+              'message': {'headline': 'docs: refresh contribution skyline'},
               'fileChanges': {'additions': additions},
           }
           query = 'mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { oid } } }'
