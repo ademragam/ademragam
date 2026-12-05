@@ -1,16 +1,9 @@
-### hey, i'm adem.
+i'm adem<br>
+studying computer science @ dhbw karlsruhe<br>
+working @ sap<br>
+building things with code & hardware
 
-computer science student. building stuff, figuring it out as i go.
+learn more about me here:
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" alt="a cat enthusiastically typing on a laptop" />
-
-<sub>very serious computer science happening here.</sub>
-
-[the stuff](https://github.com/ademragam?tab=repositories) · [the commits](https://github.com/ademragam?tab=overview#js-contribution-activity)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg" />
-  <img src="assets/contributions.svg" width="380" alt="my daily contributions as a tiny skyline" />
-</picture>
-
-<sub>a little skyline of my contributions.</sub>
+[![instagram](./badges/instagram.svg)](https://www.instagram.com/ademragam/)
+[![linkedin](./badges/linkedin.svg)](https://www.linkedin.com/in/adem-ragam-285368362/)
